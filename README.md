@@ -24,3 +24,5 @@
 - you shouldn't access other routes without login, if token is not defined redirect to login page 
 
 -Logout 
+
+-Profile 
