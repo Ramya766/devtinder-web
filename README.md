@@ -21,3 +21,6 @@
 -install react redux and redux toolkit 
 -configureStore => provider => createslice => add reucer to store
 -Add devtools redux in chrome
+- you shouldn't access other routes without login, if token is not defined redirect to login page 
+
+-Logout 
