@@ -25,4 +25,4 @@
 
 -Logout 
 
--Profile 
+-Feed 
