@@ -25,4 +25,4 @@
 
 -Logout 
 
--Feed 
+-Feed  [get feed and add feed to the store and build usercard]
