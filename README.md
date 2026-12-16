@@ -29,7 +29,9 @@
 
 -Edit profile feature built with show toast message on save profile
 
--see all my connections at one place 
+-New Page - see all my connections at one place 
+
+-New Page - see all my connection Request
 
 
 Body
