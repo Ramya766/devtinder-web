@@ -33,6 +33,11 @@
 
 -New Page - see all my connection Request
 
+-feature created to accept and reject connection request 
+
+-send/ignore the user card from feef
+-signup
+-end to end testing 
 
 Body
 

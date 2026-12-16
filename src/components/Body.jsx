@@ -1,10 +1,9 @@
-import React from "react";
+import { useEffect } from "react";
 import Navbar from "./Navbar.jsx";
 import Footer from "./Footer.jsx";
 import axios from "axios";
 import { Outlet, useNavigate } from "react-router-dom";
 import { BASE_URL } from "../utils/constant.js";
-import { useEffect } from "react";
 import { useDispatch } from "react-redux";
 import { addUser } from "../utils/userSlice.js";
 
@@ -31,10 +30,10 @@ const Body = () => {
   }, []);
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-base-100 text-base-content">
       <Navbar />
 
-      <main className="flex-grow">
+      <main className="flex-1 flex flex-col">
         <Outlet />
       </main>
 
