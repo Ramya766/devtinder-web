@@ -26,3 +26,16 @@
 -Logout 
 
 -Feed  [get feed and add feed to the store and build usercard]
+
+-Edit profile feature built with show toast message on save profile
+
+-see all my connections at one place 
+
+
+Body
+
+NavBar
+Route =/ => Feed
+Route =/login => Login
+Route =/connections => Connections
+Route =/profile => Profile

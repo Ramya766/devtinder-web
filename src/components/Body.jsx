@@ -19,23 +19,27 @@ const Body = () => {
       });
       dispatch(addUser(res.data));
     } catch (err) {
-      if (err.response === 401) {
+      if (err.response.status === 401) {
         navigate("/login");
       }
       console.log(err);
     }
-  }
-
-    useEffect(() => {
-      fetchUser();
-    }, []);
-
-    return (
-      <div>
-        <Navbar />
-        <Outlet />
-        <Footer />
-      </div>
-    );
   };
+
+  useEffect(() => {
+    fetchUser();
+  }, []);
+
+  return (
+    <div className="min-h-screen flex flex-col">
+      <Navbar />
+
+      <main className="flex-grow">
+        <Outlet />
+      </main>
+
+      <Footer />
+    </div>
+  );
+};
 export default Body;

@@ -5,6 +5,7 @@ import apptStore from "./utils/appStore.js";
 import Body from "./components/Body.jsx";
 import Feed from "./components/Feed.jsx";
 import Profile from "./components/Profile.jsx";
+import Connections from "./components/Connections.jsx";
 
 function App() {
   return (
@@ -16,6 +17,8 @@ function App() {
             <Route  index element={<Feed />} />
             <Route path="login" element={<Login />} />
             <Route path="/profile" element={<Profile/>} />
+            <Route path="/connections" element={<Connections/>} />
+            <Route path="/requests" element={<Profile/>} />
             </Route>
           </Routes>
         </BrowserRouter>
