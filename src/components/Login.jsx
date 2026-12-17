@@ -77,7 +77,7 @@ const Login = () => {
         <div className="card-body p-6 sm:p-8 gap-5">
           <div className="text-center space-y-1.5">
             <h1 className="text-2xl font-bold tracking-tight">
-              {isLoginForm ? "Sign in to DevTinder" : "Create your account"}
+              {isLoginForm ? "Login to DevTinder" : "Create your account"}
             </h1>
             <p className="text-sm text-base-content/70">
               Match with developers, share ideas &amp; build together.
